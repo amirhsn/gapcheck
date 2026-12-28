@@ -1,0 +1,52 @@
+{
+  "started_at": "2026-12-28T13:01:22+00:00",
+  "scenario": "mixed",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "qwen2.5-vl-7b-awq",
+  "concurrency": [
+    1,
+    2,
+    4,
+    8,
+    9,
+    16,
+    32
+  ],
+  "waves": 3,
+  "max_tokens": 256,
+  "thinking": "off",
+  "warmup": true,
+  "prompts": {
+    "text": "You are a football analyst. Explain in clear English, in about 220 words, how a team should defend a 1-0 lead in the last 15 minutes against an opponent that crosses a lot from wide areas. Cover compactness, defending the wide areas, set pieces, substitutions, and game management. Use short paragraphs and no markdown headings.",
+    "vision": "You are a football analyst. The images are consecutive frames from one passage of play, in order. A player decided to shoot from outside the penalty box. Based on the player positions and the situation in these frames, judge whether shooting was the right decision. Reply in at most 3 short sentences: start with \"Decision: yes\", \"Decision: no\", or \"Decision: unclear\"; then give the main reason; if no, say what the better option was. Only use what is visible in the frames; do not invent names, score, or events that are not shown."
+  },
+  "images": [
+    {
+      "name": "001.jpg",
+      "mime": "image/jpeg",
+      "bytes": 53769
+    },
+    {
+      "name": "002.jpg",
+      "mime": "image/jpeg",
+      "bytes": 55620
+    },
+    {
+      "name": "003.jpg",
+      "mime": "image/jpeg",
+      "bytes": 53603
+    },
+    {
+      "name": "004.jpg",
+      "mime": "image/jpeg",
+      "bytes": 51487
+    }
+  ],
+  "image_max_side": 0,
+  "image_quality": 85,
+  "request_body_bytes": {
+    "text": 510,
+    "vision": 287013
+  },
+  "python": "3.14.10"
+}

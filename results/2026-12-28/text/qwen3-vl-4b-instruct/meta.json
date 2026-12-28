@@ -1,0 +1,28 @@
+{
+  "started_at": "2026-12-28T13:07:49+00:00",
+  "scenario": "text",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "model": "qwen3-vl-4b-instruct",
+  "concurrency": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "waves": 3,
+  "max_tokens": 256,
+  "thinking": "off",
+  "warmup": true,
+  "prompts": {
+    "text": "You are a football analyst. Explain in clear English, in about 220 words, how a team should defend a 1-0 lead in the last 15 minutes against an opponent that crosses a lot from wide areas. Cover compactness, defending the wide areas, set pieces, substitutions, and game management. Use short paragraphs and no markdown headings."
+  },
+  "images": [],
+  "image_max_side": null,
+  "image_quality": null,
+  "request_body_bytes": {
+    "text": 513
+  },
+  "python": "3.14.10"
+}
