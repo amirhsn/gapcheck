@@ -3,19 +3,37 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "gapcheck"
+name = "llm-gapcheck"
 version = "0.1.0"
-description = "Do concurrent LLM streams stall at the same time? Measure stall overlap in streaming benchmark logs."
+description = "Check if concurrent LLM streams stalls at the same time, and measure how much they overlap."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
+authors = [{ name = "amirhsn" }]
+keywords = ["llm", "streaming", "benchmark", "latency", "stall"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: System :: Benchmark",
+    "Environment :: Console",
+]
 dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/amirhsn/gapcheck"
+Repository = "https://github.com/amirhsn/gapcheck"
+Issues = "https://github.com/amirhsn/gapcheck/issues"
 
 [project.optional-dependencies]
 dev = ["pytest>=8.3", "ruff>=0.6"]
 
 [project.scripts]
-gapcheck = "gapcheck.cli:main"
+llm-gapcheck = "llm_gapcheck.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

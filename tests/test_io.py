@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pytest
 
-from gapcheck.io import RunFormatError, load_run
+from llm_gapcheck.io import RunFormatError, load_run
 
 ROOT = Path(__file__).resolve().parents[1]
 EXAMPLES = ROOT / "examples"

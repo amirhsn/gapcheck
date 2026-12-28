@@ -23,7 +23,7 @@ def parse_thresholds(value: str) -> list[float]:
 
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="gapcheck", description="Do concurrent LLM streams stall at the same time?"
+        prog="llm-gapcheck", description="Do concurrent LLM streams stall at the same time?"
     )
     sub = parser.add_subparsers(dest="command", required=True)
     run = sub.add_parser("run", help="analyze one benchmark run JSON file")

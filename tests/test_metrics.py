@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from gapcheck.io import load_run
-from gapcheck.metrics import (
+from llm_gapcheck.io import load_run
+from llm_gapcheck.metrics import (
     analyze,
     chunk_timeline,
     eligible_requests,
@@ -11,7 +11,7 @@ from gapcheck.metrics import (
     shared_stall_time,
     stall_intervals,
 )
-from gapcheck.models import Run
+from llm_gapcheck.models import Run
 
 ROOT = Path(__file__).resolve().parents[1]
 EXAMPLES = ROOT / "examples"
